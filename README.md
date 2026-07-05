@@ -27,7 +27,7 @@ AI Agent Guardian Ultra Pro is a premium, high-performance security browser exte
 ## 🚀 Purchase & Activation Workflow
 
 1. **Evaluation Phase:** Simply load the tool into your operational workspace to initiate your automated trial window.
-2. **Transactional Transfer:** Initiate checkout via the integrated user panel. The tool redirects users to our fortified web node (`https://vercel.app`) to deploy payments securely via public chains.
+2. **Transactional Transfer:** Initiate checkout via the integrated user panel. The tool redirects users to our fortified web node (`https://fastguard.vercel.app`) to deploy payments securely via public chains.
 3. **Cryptographic Validation:** Once your decentralized settlement settles on-chain, click **Verify Subscription**. The tool will automatically pull ledger validations and maintain active defense routines for 30 calendar days.
 
 ---
